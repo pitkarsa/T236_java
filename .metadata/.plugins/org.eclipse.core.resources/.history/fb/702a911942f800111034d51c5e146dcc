@@ -1,0 +1,20 @@
+package day7;
+
+import java.util.Scanner;
+
+public class DigitSeparation {
+	public static void main(String[] args) {
+		Scanner sc = new Scanner(System.in);
+		System.out.println("plz enter any no");
+		int num=sc.nextInt();
+		sc.close();
+		int digit;
+		
+		while(num !=0 ) {
+			digit = num%10;
+			System.out.println("digit="+digit);
+			num /= 10; 
+		}
+		
+	}
+}

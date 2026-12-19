@@ -1,0 +1,9 @@
+package day2;
+
+public class PercentageCalculation {
+	// percentage =  math+chem+phy *100/300
+	
+	public static void main(String[] args) {
+		
+	}
+}

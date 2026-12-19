@@ -1,0 +1,33 @@
+package day7;
+
+import java.util.Scanner;
+
+public class MiniCalculator_MenuDriven {
+	public static void main(String[] args) {
+		Scanner sc = new Scanner(System.in);
+		int choice =0;
+		do {
+			System.out.println("====== arithmetic operations =======");
+			System.out.println("1. Addition \n2.Subtraction");
+			System.out.println("Plz enter your choice");
+			choice = sc.nextInt(); // 2
+			System.out.println("plz enter two no:");
+			int num1 = sc.nextInt();
+			int num2 = sc.nextInt();
+			int result;
+			switch(choice) {
+			case 1:
+				result=num1+num2;
+				System.out.println("Addition result is "+result);
+				break;
+			case 2:
+				result=num1-num2;
+				System.out.println("Subtraction result is "+result);
+				break;
+			default:
+				System.out.println("please enter the valid choice between 1 to 5");
+			}
+		} while(choice <=5);
+		System.out.println("Thank you for using Mini Calculator App !!");
+	}
+}

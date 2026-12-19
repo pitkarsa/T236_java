@@ -1,0 +1,27 @@
+package day3_relational;
+
+public class Basics {
+	public static void main(String[] args) {
+		// relational operators and arithmetic operatrs work on numeric data types ( 
+		
+		// relational operators (return the boolean): < lt, <= le , > gt, >= ge,  
+		// == (eq - equality), != (ne - inequality) 
+		
+		//int sum = n1 + n2; // n1, n2 are the operands on which + operator works
+		// + concatination operator
+		int n1=5, n2=3, n3=5;
+		System.out.println(n1 == n2);
+		
+		System.out.println(n1 <= n2); // false - 
+		System.out.println(n1 <= n3); // true
+		System.out.println(n1 == n3); // true
+		System.out.println(n1 != n2); // true
+		System.out.println(n1 > n2); // true
+		System.out.println(n2 >= n3); // false
+		
+		
+		
+		
+		
+	}
+}

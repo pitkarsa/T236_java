@@ -1,0 +1,16 @@
+package day1;
+
+public class Operators {
+	public static void main(String[] args) {
+		// Assignment operator =
+		// works from right to left
+		
+		int num = 10;
+		int square ;
+		square = num*num;
+//		num*num = square ; invalid stmt
+		
+		System.out.println(num + " suare is "+ square);
+		
+	}
+}

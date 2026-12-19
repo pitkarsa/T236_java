@@ -1,0 +1,27 @@
+package day1;
+
+public class Operators {
+	public static void main(String[] args) {
+		// Assignment operator =
+		// works from right to left
+		
+		int num = 10;
+		int square ;
+		square = num*num;
+//		num*num = square ; invalid stmt
+		
+		System.out.println(num + " square is "+ square);
+		
+		// arithmetic operators : +, -, *, /, % (mod)
+		int num1 = 7, num2 = 10;
+		int add = num1 + num2;
+		System.out.println("ADdition is "+add);
+		
+		// division -> 
+		int div = num1 / num2; // evaluation 7/10 ==> 0.7 (int answer is 0)
+		double division = num1/ num2; // 0.0
+		System.out.println(div + " "+division);
+		
+		
+	}
+}

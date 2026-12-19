@@ -1,0 +1,35 @@
+package day7;
+
+import java.util.Scanner;
+
+public class DigitSeparation {
+	public static void main(String[] args) {
+		/*
+		 while - digit separation case study
+   e.g.no is      275    --separated digits--> 5, 7, 2
+
+
+num =275
+	int digit = num%10 ==> 5
+	num = num/10 ==> 27
+num=27
+ 	digit = num%10 ==> 7
+        num = num/10 ==> 2
+num=2
+        digit = num%10   ==> 2
+	num = num/10 ===> 0
+		 */
+		Scanner sc = new Scanner(System.in);
+		System.out.println("plz enter any no");
+		int num=sc.nextInt();
+		sc.close();
+		int digit;
+		
+		while(num !=0 ) {
+			digit = num%10;
+			System.out.println("digit="+digit);
+			num /= 10; 
+		}
+		
+	}
+}

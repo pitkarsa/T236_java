@@ -1,0 +1,16 @@
+package day3_relational;
+
+public class ArithmeticOperators {
+	public static void main(String[] args) {
+		// = assignment operator
+		// +, -, *, /, % arithmetic 
+		
+		int accountBalance =10000, depositAmount = 20000;
+		
+//		accountBalance = accountBalance + depositAmount ;		
+		accountBalance += depositAmount ;
+		System.out.println("Updated balance = "+accountBalance);
+		
+		// arithmetic assignment operator : +=, -=, *=, /=, %=
+	}
+}

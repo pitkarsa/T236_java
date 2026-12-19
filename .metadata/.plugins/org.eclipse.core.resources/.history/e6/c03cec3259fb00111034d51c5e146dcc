@@ -1,0 +1,8 @@
+package day9;
+
+public class Factors {
+	// 1. Prime or composite (1 not prime not composite)
+	// 2. perfect no: 6 --> 1,2,3 (6)
+	// 3. count prime no between 2 to 100
+	
+}
